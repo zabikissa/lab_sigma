@@ -1,0 +1,17 @@
+title: Failed Login Administrator
+id: ec668b6b-044b-417e-98dc-d16065595264
+status: experimental
+description: echec connection compte admin
+author: Interactive Sigma Generator
+date: '2026-03-11'
+logsource:
+  category: windows
+detection:
+  selection:
+    EventID: 4625
+    UserName: Administrator
+  condition: (EventID and UserName)
+level: high
+tags:
+- auto-generated
+- attack.T1078

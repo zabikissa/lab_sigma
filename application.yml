@@ -1,0 +1,17 @@
+title: erreur application web
+id: a42f9243-2212-49dc-9723-1045dab8f2a0
+status: experimental
+description: applicatio web failed
+author: Interactive Sigma Generator
+date: '2026-03-11'
+logsource:
+  category: application
+detection:
+  selection:
+    ApplicationName: Mon_application_webapp
+    Message: DB fail
+  condition: (ApplicationName and Message)
+level: high
+tags:
+- auto-generated
+- attack.T4886

@@ -1,0 +1,18 @@
+title: Suspicious_SSH
+id: aca2ef5d-ed7c-4d93-abb3-84383c448b38
+status: experimental
+description: tentative SSH suspecte
+author: Interactive Sigma Generator
+date: '2026-03-11'
+logsource:
+  category: network
+detection:
+  selection:
+    DestinationPort: 22
+    SourceIP: 192.168.1.100
+  condition: (DestinationPort and SourceIP)
+level: high
+tags:
+- auto-generated
+- attack.T1078
+- attack.T1110
